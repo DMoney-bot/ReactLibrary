@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/ReactLibrary/static/css/main.9363f8ae.css",
+    "main.js": "/ReactLibrary/static/js/main.dd4f1ae6.js",
+    "static/js/453.25045c67.chunk.js": "/ReactLibrary/static/js/453.25045c67.chunk.js",
+    "static/media/Undraw_Books.svg": "/ReactLibrary/static/media/Undraw_Books.64f45ed25262241aba12eff6dcb25d88.svg",
+    "static/media/Library.svg": "/ReactLibrary/static/media/Library.70d0a6a90c21c295982ded03f9ea8615.svg",
+    "static/media/empty_cart.svg": "/ReactLibrary/static/media/empty_cart.378125a834ec5473a1cffd7c59e06527.svg",
+    "index.html": "/ReactLibrary/index.html",
+    "static/media/wave.svg": "/ReactLibrary/static/media/wave.42edd5970e3619090a0f.svg",
+    "main.9363f8ae.css.map": "/ReactLibrary/static/css/main.9363f8ae.css.map",
+    "main.dd4f1ae6.js.map": "/ReactLibrary/static/js/main.dd4f1ae6.js.map",
+    "453.25045c67.chunk.js.map": "/ReactLibrary/static/js/453.25045c67.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9363f8ae.css",
+    "static/js/main.dd4f1ae6.js"
+  ]
+}
